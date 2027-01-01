@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Markdown in your messages",
+    "description": "Renders Markdown in your own chat messages: fenced code blocks, inline code, headings, lists, quotes, tables, links, and emphasis. Assistant messages already use Markdown; this bundle extends the rendering to user message bubbles. Turn it off in Plugins to return to plain-text user messages."
+  }
+}

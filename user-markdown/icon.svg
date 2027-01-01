@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M10.5 25.5L10.5 29.5L15.5 25.5H24C27.31 25.5 30 22.81 30 19.5V12C30 8.69 27.31 6 24 6H12C8.69 6 6 8.69 6 12V19.5C6 22.33 8.03 24.7 10.5 25.5Z" stroke="url(#user-markdown-mark)" stroke-width="2.3" stroke-linejoin="round"/>
+  <path d="M14.2 10.8L12.6 15.4M18.4 10.8L16.8 15.4M22.6 10.8L21 15.4" stroke="url(#user-markdown-mark)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M12.5 19.6H23.5" stroke="url(#user-markdown-mark)" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <defs>
+    <linearGradient id="user-markdown-mark" x1="18" y1="6" x2="18" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session panel on new chats",
+    "description": "Shows the Session panel (the Environment section: workspace and main folder) immediately on the new-session screen, before the first message. Once the conversation starts, the built-in Session panel takes over. It docks on the right when the window has room and shows as a compact overlay on narrow windows. It stays hidden when the Session panel was turned off."
+  }
+}

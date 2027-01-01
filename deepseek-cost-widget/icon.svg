@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="dpw-clock-rim" x1="9" y1="7" x2="26" y2="27" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4b8df8"/>
+      <stop offset="1" stop-color="#1f5fd6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="17.2" cy="16.8" r="10.2" fill="none" stroke="url(#dpw-clock-rim)" stroke-width="2.5"/>
+  <path d="M17.2 10.9v6.1l4.1 2.5" fill="none" stroke="#2a5fbf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="26.5" cy="26.4" r="5.7" fill="#1b9a6c"/>
+  <path d="M24.2 25.2l2.3 2.4 2.4-2.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

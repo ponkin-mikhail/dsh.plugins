@@ -1,0 +1,3 @@
+- insert:
+    - id: session-panel-hero
+      name: '@local/session-panel-hero'

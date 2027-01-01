@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tariff schedule",
+    "description": "Shows a compact tariff widget just below the Session panel, outside it: whether DeepSeek API pricing is currently peak or off-peak, a live countdown, and a collapsible schedule in your local time zone. Includes Hide/Show tariff schedule actions in the More menu. Pricing uses Beijing time (UTC+8) and includes Chinese public holidays for 2026–2027. This is a separate plugin; the Current cost widget is installed separately."
+  }
+}

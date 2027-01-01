@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Current cost",
+    "description": "Shows a collapsible estimate of the current chat's DeepSeek cost (CNY and USD, with token count) and the remaining account balance just below the Session panel, outside it. Expanded, the card breaks the calculation into uncached input, cache read, cache write, and output, each with its tokens, average price per 1M, and contribution to the total. The balance is fetched with the DeepSeek API key or account sign-in and remains visible in the collapsed card. The More menu has a separate Hide/Show action for current cost. Cost is estimated per request from its model and time."
+  }
+}
