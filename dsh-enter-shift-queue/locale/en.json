@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Enter to break, Ctrl+Enter to steer",
+    "description": "Remaps the message composer: Enter inserts a line break, Ctrl+Enter (Cmd+Enter on Mac) steers a busy agent, and Shift+Enter queues the message. While the agent is idle, Ctrl+Enter and Shift+Enter simply send. Enter also closes any open suggestion or command menu, so pick a menu item with Tab or the mouse. With an empty draft, Ctrl+Enter steers queued messages when available and Shift+Enter does nothing. When steering is unavailable, DSH queues the message instead. IME composition and Alt/AltGraph combinations are left to DSH. Turn the plugin off to restore DSH's standard keys."
+  }
+}
